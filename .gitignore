@@ -1,0 +1,43 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# IDE and OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Codex/local agent metadata
+.agents/
+.codex/
+
+# Generated EDA, model, and training artifacts
+ai_eda_generator/eda_output/
+ai_eda_generator/catboost_info/
+
+# Generic generated model and report files
+*.pkl
+*.joblib
+*.onnx
+
+# Coverage and build artifacts
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
